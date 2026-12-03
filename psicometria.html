@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiabilidad, validez y error de medición | Psyche Lab</title>
+<meta name="description" content="Guía universitaria de psicometría básica con un ejemplo ficticio y un simulador de error estándar de medición.">
+<link rel="canonical" href="https://nexodipa.github.io/psyche-lab-sitio-web/psicometria.html">
+<link rel="stylesheet" href="biblioteca.css?v=4">
+<link rel="stylesheet" href="psicometria.css">
+<script defer src="biblioteca.js"></script>
+<script defer src="psicometria.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="shell mast"><a class="brand" href="./"><span aria-hidden="true">PL</span>Psyche Lab</a><a class="quiet" href="biblioteca.html#guias">Volver a la biblioteca</a></header>
+<main id="contenido" class="shell">
+<section class="psy-intro" aria-labelledby="titulo">
+ <p class="kicker">04 / MEDICIÓN · PSICOMETRÍA BÁSICA</p>
+ <h1 id="titulo">Un puntaje no habla solo.</h1>
+ <p class="lede">Distingue precisión, validez e incertidumbre. Después, cambia la fiabilidad y observa qué ocurre con el error estándar de medición.</p>
+ <nav aria-label="En esta guía" class="psy-nav"><a href="#ideas">Ideas clave</a><a href="#simulador">Simulador</a><a href="#caso">Caso de repaso</a></nav>
+</section>
+<article id="ideas" class="unit">
+ <h2>Tres preguntas distintas</h2>
+ <div class="psy-ideas">
+  <section><h3>1. ¿Qué tan preciso?</h3><p>La <strong>fiabilidad</strong> describe la consistencia de las puntuaciones bajo condiciones especificadas. Consistencia interna y estabilidad temporal no son intercambiables. Reporta el tipo de estimación, la población y las condiciones; un coeficiente no es una constante universal del instrumento.</p></section>
+  <section><h3>2. ¿Qué significa?</h3><p>La <strong>validez</strong> depende de si la evidencia y la teoría apoyan la interpretación para el uso propuesto. Un puntaje útil para orientar apoyos en un curso no queda justificado automáticamente para seleccionar estudiantes en otro.</p></section>
+  <section><h3>3. ¿Cuánta incertidumbre?</h3><p>El <strong>error estándar de medición</strong> (EEM) resume la imprecisión típica en unidades del puntaje. No identifica cuánto «se equivocó» una medición concreta ni sustituye la revisión de sesgos o de contexto.</p></section>
+ </div>
+</article>
+<article id="simulador" class="unit">
+ <p class="kicker">LABORATORIO / DATOS FICTICIOS</p><h2>Misma escala, distinta precisión</h2>
+ <p>Imagina una prueba de práctica en una clase inventada. Fijamos la desviación estándar de los puntajes en <strong>10 puntos</strong>. En este modelo clásico simplificado, EEM = DE × √(1 − r), donde r es la fiabilidad estimada.</p>
+ <div class="psy-lab">
+  <div><label for="reliability"><strong>Fiabilidad estimada (r)</strong></label>
+   <input type="range" id="reliability" min="0.50" max="0.99" step="0.01" value="0.84">
+   <div class="psy-scale" aria-hidden="true"><span>0,50</span><span>0,99</span></div>
+   <p>Compara <button type="button" class="preset" data-r="0.64">0,64</button> con <button type="button" class="preset" data-r="0.84">0,84</button>.</p>
+  </div>
+  <div class="psy-result"><p><strong>r = <output id="r-display" for="reliability">0,84</output></strong></p><p>EEM: <output id="sem-display" for="reliability">4,00</output> puntos</p><meter id="error-meter" min="0" max="8" value="4" aria-label="Error estándar en puntos"></meter></div>
+ </div>
+ <details><summary>Ver el cálculo y sus límites</summary><p>Si r = 0,84: 10 × √0,16 = 4 puntos. Si r = 0,64: 10 × √0,36 = 6 puntos. La comparación mantiene fija la dispersión; en datos reales el error también puede cambiar según el nivel del puntaje o la población. No se calcula aquí un intervalo individual, un baremo ni un diagnóstico.</p></details>
+</article>
+<article id="caso" class="unit">
+ <p class="kicker">CASO DE REPASO</p><h2>¿Preciso para qué?</h2>
+ <p>Un cuestionario ficticio repite casi literalmente varias preguntas sobre el tiempo dedicado a tareas. Sus puntuaciones muestran alta consistencia interna. Alguien propone usarlo para diagnosticar trastornos de ansiedad en estudiantes nuevos.</p>
+ <fieldset class="quiz"><legend>¿Qué puedes sostener con lo anterior?</legend>
+ <button type="button" data-feedback="No. La consistencia no establece qué mide el cuestionario ni justifica un diagnóstico.">La fiabilidad basta para el nuevo uso.</button>
+ <button type="button" data-feedback="Correcto. La consistencia observada no justifica esa interpretación ni ese uso. Haría falta evidencia pertinente, y esta ficha no es una herramienta clínica.">Falta evidencia para la interpretación y el uso propuestos.</button>
+ <button type="button" data-feedback="No. La fiabilidad informa sobre precisión bajo ciertas condiciones; no equivale a cero sesgo ni elimina la necesidad de evidencia de validez.">Una puntuación precisa nunca está sesgada.</button>
+ <p class="response" aria-live="polite"></p></fieldset>
+ <p class="source">Lectura: <a href="https://www.aera.net/Publications/Books/Standards-for-Educational-Psychological-Testing-2014-Edition">AERA, APA y NCME (2014), <cite>Estándares para pruebas educativas y psicológicas</cite></a>, capítulos 1 y 2; edición en español disponible.</p>
+</article>
+</main>
+<footer class="shell footer"><p>Recurso universitario independiente. No usa datos de pacientes ni guarda tus respuestas. No ofrece diagnóstico ni psicoterapia.</p><a href="biblioteca.html#guias">Ver las otras guías</a></footer>
+</body>
+</html>
