@@ -1,5 +1,18 @@
 # Psyche Lab
 
+**Materiales para aprender psicología y practicar cómo se evalúa la evidencia.** Pensado para estudiantes y docentes que buscan ejemplos, guías breves y ejercicios reutilizables.
+
+[**Abrir biblioteca universitaria →**](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html) · [**Conocer el proyecto →**](https://nexodipa.github.io/psyche-lab-sitio-web/)
+
+- **Métodos:** practica la distinción entre correlación y causalidad y revisa un artículo con una lista de preguntas.
+- **Aprendizaje:** prueba un plan de recuperación activa y repaso espaciado de una semana.
+- **Neurociencia:** explora un esquema interactivo de la sinapsis química.
+- **Hábitos:** descarga en la biblioteca la ficha imprimible de una página «Un paso posible».
+
+*English: Educational psychology resources with worked examples, an interactive synapse diagram and a printable habit worksheet. The library is in Spanish.*
+
+**Alcance educativo:** no ofrece psicoterapia, diagnóstico, interpretación de pruebas ni atención de crisis. No introduzcas datos de pacientes.
+
 ## Alcance vigente: 13 de octubre de 2026
 
 La web publica ofrece materiales educativos por encargo: guias de estudio,
