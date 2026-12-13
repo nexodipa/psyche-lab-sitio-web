@@ -79,7 +79,8 @@ const applyLanguage = (lang) => {
       )
     );
   }
-  localStorage.setItem("psycheLabLanguage", activeLang);
+  // Preferences are optional: restricted storage must not disable the page.
+  try { localStorage.setItem("psycheLabLanguage", activeLang); } catch {}
   if (languageSelect) languageSelect.value = activeLang;
 };
 
@@ -103,7 +104,9 @@ prepareTranslationMemory();
 
 if (languageSelect) {
   const urlLanguage = new URLSearchParams(window.location.search).get("lang");
-  const savedLanguage = urlLanguage || localStorage.getItem("psycheLabLanguage") || "es";
+  let storedLanguage = null;
+  try { storedLanguage = localStorage.getItem("psycheLabLanguage"); } catch {}
+  const savedLanguage = urlLanguage || storedLanguage || "es";
   applyLanguage(savedLanguage);
   languageSelect.addEventListener("change", (event) => applyLanguage(event.target.value));
 }
