@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 250" width="900" height="500" role="img" aria-labelledby="sinapsis-diagrama"><title id="sinapsis-diagrama">Chemical synapse: presynaptic terminal, synaptic cleft and postsynaptic membrane (all three stages shown).</title>
+ <rect width="450" height="250" rx="11" fill="#eef2e8"/>
+ <path d="M125 0v40c-38 12-56 39-51 62 6 25 44 34 151 34s145-9 151-34c5-23-13-50-51-62V0" fill="#d3e7db" stroke="#36624f" stroke-width="3"/>
+ <path d="M18 203q230-26 414 0v47H18Z" fill="#e9dfca" stroke="#987442" stroke-width="3"/>
+ <path class="stage-1" d="M225 13v65m-12-13 12 15 12-15" fill="none" stroke="#287058" stroke-width="6"/>
+ <g fill="#f7f7ed" stroke="#50816a" stroke-width="2"><circle cx="163" cy="104" r="15"/><circle cx="228" cy="110" r="15"/><circle cx="286" cy="104" r="15"/></g>
+ <g class="stage-2" fill="#b46a26"><circle cx="201" cy="140" r="6"/><circle cx="237" cy="156" r="6"/><circle cx="270" cy="173" r="6"/><circle cx="180" cy="164" r="6"/></g>
+ <g class="stage-3" fill="#426e58"><path d="M144 205v-25h11v12h13v-12h11v25zm69 0v-25h11v12h13v-12h11v25zm69 0v-25h11v12h13v-12h11v25z"/></g>
+ </svg>
