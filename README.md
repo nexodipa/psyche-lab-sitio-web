@@ -1,4 +1,42 @@
-# Psyche Lab
+# Psyche Lab | Psychology learning library
+
+**A free Spanish-language learning resource for psychology students, instructors and independent learners.** Explore research literacy, memory and learning, biological psychology, and introductory psychometrics through examples and exercises in a browser.
+
+[**Try the university library →**](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html) · [**Project home →**](https://nexodipa.github.io/psyche-lab-sitio-web/) · [**Measurement primer →**](https://nexodipa.github.io/psyche-lab-sitio-web/psicometria.html)
+
+## Try it in one minute
+
+1. Open the [fictional classroom example](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html#metodos).
+2. Read the claim about sleep and grades, then choose the defensible conclusion. The exercise provides immediate feedback and encourages you to consider alternative explanations.
+3. Open [the chemical synapse lesson](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html#neurociencia) and switch between arrival, release and response. No account or patient data is needed.
+
+Both interactions were checked on the public site on 28 December 2026. The correlation example returned feedback for the association answer; the second and third synapse stages displayed their corresponding explanations.
+
+[![Chemical synapse: presynaptic terminal, synaptic cleft and postsynaptic membrane](docs/synapse-preview.svg)](https://nexodipa.github.io/psyche-lab-sitio-web/biblioteca.html#neurociencia)
+
+*Actual diagram from the interactive library, shown as one static teaching illustration. Open the lesson for the individual stages.*
+
+## What is available
+
+| Resource | Format |
+| --- | --- |
+| Research methods: association vs. causation | Fictional case and feedback; reading checklist |
+| Learning and memory | Retrieval practice and spaced study example |
+| Biological psychology | Interactive chemical synapse diagram |
+| Measurement | Introductory psychometric simulator for learning |
+| Habits and study organization | [Printable one-page Spanish worksheet](https://nexodipa.github.io/psyche-lab-sitio-web/assets/psyche-lab-un-paso-posible.pdf) |
+
+The main site has translated interface/portfolio text; the university library and learning materials are in Spanish. Lessons link to sources including OpenStax Psychology 2e and the Dunlosky et al. study-techniques review. Referenced corrections and teaching feedback are welcome via [Issues](https://github.com/nexodipa/psyche-lab-sitio-web/issues).
+
+**Educational scope only.** This is not psychotherapy, a diagnostic or clinical assessment service, crisis care, or a tool for interpreting a person's test results. Do not enter or share patient or student-identifying information. The project does not claim clinical authorization. The homepage's request form prepares copyable text rather than sending it. Editorial images are not photos of the project's facilities.
+
+**Status:** the linked deployment is the public main version. The draft synaptic plasticity mini-lab ([PR #2](https://github.com/nexodipa/psyche-lab-sitio-web/pull/2)) is not part of the verified demo. No runtime or clinical validation is claimed here.
+
+## Local development
+
+Open `index.html` or `biblioteca.html` in a browser. Preserve the directory structure. See the Spanish documentation below for the available scope check and source files.
+
+## Español | Psicología para estudiar
 
 **Materiales para aprender psicología y practicar cómo se evalúa la evidencia.** Pensado para estudiantes y docentes que buscan ejemplos, guías breves y ejercicios reutilizables.
 
@@ -8,8 +46,6 @@
 - **Aprendizaje:** prueba un plan de recuperación activa y repaso espaciado de una semana.
 - **Neurociencia:** explora un esquema interactivo de la sinapsis química.
 - **Hábitos:** descarga en la biblioteca la ficha imprimible de una página «Un paso posible».
-
-*English: Educational psychology resources with worked examples, an interactive synapse diagram and a printable habit worksheet. The library is in Spanish.*
 
 **Alcance educativo:** no ofrece psicoterapia, diagnóstico, interpretación de pruebas ni atención de crisis. No introduzcas datos de pacientes.
 
